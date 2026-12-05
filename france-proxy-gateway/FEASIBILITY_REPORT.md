@@ -215,3 +215,9 @@ VpnService on that firmware, Architecture A would be re-opened and this report r
 - Gateway: Redmi 12, Xiaomi HyperOS 2.0.210.0, Android 15 (API 35, build AP3A.240905.015.A2), security patch 2026-09-01.
 - Consequences: on API 35 I expect LocalOnlyHotspot to give system-chosen SSID/password (config variant believed to be a later API level; verify in EXP-2) -> C2 cannot be named FRANCE_PROXY, C1 can (manual). HyperOS background-kill/autostart/battery rules must be in the setup wizard. STA+AP concurrency on this model unknown (EXP-3).
 - Still missing: EXP-1 result (does a Xiaomi-side VPN carry tethered traffic).
+
+## 12. EXP-1 result (owner, 2026-12-05) — PROVISIONAL
+- Redmi 12 with Super Proxy (VPN-based) active: ifconfig.me = 31.169.69.76 (Turkey), VPN icon shown.
+- Samsung A04 joined the Redmi's hotspot at the same time: ifconfig.me = 105.66.132.133 (not the proxy IP).
+- Reading: tethered client traffic did NOT enter the gateway's VPN. Consistent with section 2; Architecture A stays rejected.
+- Caveat: control still pending — Samsung may have used its own mobile data. Control: stop VPN on Redmi, confirm Redmi shows 105.66.132.133; if not, repeat with Samsung mobile data off.

@@ -2,7 +2,7 @@
 
 | ID | Date | Decision | Status | Rationale / Evidence |
 |----|------|----------|--------|----------------------|
-| D-001 | 2026-12-05 | Reject Architecture A (transparent tethering gateway) | Provisional — confirm with EXP-1 | Forwarded tether packets never reach VpnService TUN; no public API to alter forwarding path; needs Root/system perms (FEASIBILITY §2) |
+| D-001 | 2026-12-05 | Reject Architecture A (transparent tethering gateway) | Provisional — EXP-1 supports it, control pending | Forwarded tether packets never reach VpnService TUN; no public API to alter forwarding path; needs Root/system perms (FEASIBILITY §2) |
 | D-002 | 2026-12-05 | Reject Architecture B as primary | Final | Advisory proxy, UDP/DNS bypass, **fails open** |
 | D-003 | 2026-12-05 | Select Architecture C (Samsung VpnService, Always-on + Lockdown, no direct fallback) | Provisional — EXP-6 | Only design where the OS itself enforces fail-closed without Root |
 | D-004 | 2026-12-05 | Prefer C2 (LocalOnlyHotspot + gateway relay) over C1 if EXP-2/3/4 pass | Open | Defense in depth; costs SSID naming |
