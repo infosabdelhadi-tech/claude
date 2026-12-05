@@ -212,4 +212,6 @@ VpnService on that firmware, Architecture A would be re-opened and this report r
 ## 11. Target device facts (owner-supplied screenshots, 2026-12-05)
 - Client: Samsung Galaxy A04 SM-A045F/DS, Android 14 (API 34), One UI 6.1, kernel 4.19.191, security patch 2026-08-05.
 - Consequences: `isAlwaysOn()`/`isLockdownEnabled()` available (API 29+); Android 14 foreground-service-type rules apply to the client app; Samsung "switch to mobile data" behaviour to be tested in EXP-4.
-- Gateway: Xiaomi/Redmi model, Android and MIUI/HyperOS version **still unknown**.
+- Gateway: Redmi 12, Xiaomi HyperOS 2.0.210.0, Android 15 (API 35, build AP3A.240905.015.A2), security patch 2026-09-01.
+- Consequences: on API 35 I expect LocalOnlyHotspot to give system-chosen SSID/password (config variant believed to be a later API level; verify in EXP-2) -> C2 cannot be named FRANCE_PROXY, C1 can (manual). HyperOS background-kill/autostart/battery rules must be in the setup wizard. STA+AP concurrency on this model unknown (EXP-3).
+- Still missing: EXP-1 result (does a Xiaomi-side VPN carry tethered traffic).
