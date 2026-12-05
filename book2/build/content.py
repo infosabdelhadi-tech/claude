@@ -1,5 +1,5 @@
 import re,glob
-TITLE="Sur le rebord du ciel, je t'écris"
+TITLE="Sur le rebord du ciel, je t'écris"
 SUB="80 lettres d'un chat à celui qui l'a aimé"
 AUTHOR="Ysaline Corbier"
 PARTS=[

@@ -61,7 +61,7 @@ h3.sec{{text-align:center;font-size:17pt;margin:0.2in 0 0.3in;font-weight:bold}}
 import json
 TIER=json.load(open('tier.json')) if os.path.exists('tier.json') else {}
 SIZES={0:(2.1,1.6),1:(1.5,1.15),2:(1.0,0.8),3:None}
-INTRO={"Première partie":"Il y a toujours un premier jour. Le mien sentait la peur, le carton et la promesse.","Deuxième partie":"Les jours ordinaires sont ceux qu'on regrette le plus. Je te les rends, un à un.","Troisième partie":"Le temps a commencé à marcher plus doucement. Nous avons marché avec lui.","Quatrième partie":"Ces lettres sont les plus difficiles. Lis-les quand tu le peux, ou ne les lis pas.","Cinquième partie":"La vie continue, autrement. Je continue de t'écrire, et toi, de vivre."}
+INTRO={"Première partie":"Un chat ne dit presque rien, et pourtant il dit tout. Voici ce que je n’ai jamais dit.","Deuxième partie":"Les jours ordinaires sont ceux qu’on regrette le plus. Je te les rends, un à un.","Troisième partie":"Le temps a commencé à marcher plus doucement. Nous avons marché avec lui, jusqu’au seuil.","Quatrième partie":"Ces lettres sont les plus difficiles. Lis-les quand tu le peux, ou ne les lis pas.","Cinquième partie":"La vie continue, autrement. Je continue de t’écrire, et toi, de vivre."}
 def letter(n):
     l=L[n]
     h=f'<div class="letterL" id="l{n}"><div class="lh"><span class="no">Lettre&nbsp;#{n}</span><h2>{l["title"]}</h2></div>'
@@ -75,14 +75,14 @@ def build():
     B.append(f'<div class="pgR"><div class="ht">{esc(TITLE)}</div></div>')
     B.append('<div class="pgL"></div>')
     B.append(f'<div class="pgR tt"><h1>{esc(TITLE)}</h1><div class="sub">{esc(SUB)}</div><div class="au">{AUTHOR}</div></div>')
-    B.append(f'<div class="pgL sm small" style="padding-top:5.2in"><p>© 2026 {AUTHOR}. Tous droits réservés.</p><p>Aucune partie de ce livre ne peut être reproduite sans l’autorisation écrite de l’autrice, sauf brèves citations dans un article ou une critique.</p><p>Ce livre est une œuvre littéraire. Le chien qui écrit n’a ni nom ni race&nbsp;: c’est le tien.</p><p>Première édition, 2026. Publié de manière indépendante.</p><p>ISBN&nbsp;: 9798148960355</p></div>')
+    B.append(f'<div class="pgL sm small" style="padding-top:5.2in"><p>© 2026 {AUTHOR}. Tous droits réservés.</p><p>Aucune partie de ce livre ne peut être reproduite sans l’autorisation écrite de l’autrice, sauf brèves citations dans un article ou une critique.</p><p>Ce livre est une œuvre littéraire. Le chat qui écrit n’a ni nom ni race&nbsp;: c’est le tien.</p><p>Première édition, 2026. Publié de manière indépendante.</p></div>')
     B.append('<div class="pgR center" style="padding-top:2.6in"><p style="text-align:center;font-style:italic;font-size:16pt">Pour</p><div style="width:2.6in;margin:.5in auto 0;border-bottom:0.8pt solid #444;height:.1in"></div><p style="text-align:center;margin-top:.8in;font-style:italic">et pour tous ceux qui attendent encore<br>un pas derrière la porte.</p></div>')
     B.append('<div class="pgL center"><div style="margin-top:.9in;text-align:center;font-style:italic">Son nom, et sa photo</div><div class="frame"></div><p class="center" style="font-style:italic;font-size:11pt">Colle ici une photo, ou dessine-le.</p></div>')
     B.append('<div class="pgR"><h3 class="sec">Avant les lettres</h3>'
-      '<p>Ce livre n’est pas une histoire que l’on lit d’une traite. Ce sont quatre-vingts lettres, écrites par un chien qui n’est plus là, à celui ou celle qui l’a aimé.</p>'
-      '<p>Le chien n’a pas de nom, pas de race, pas de couleur de poil. Et la personne à qui il écrit n’a ni âge, ni visage. C’est voulu&nbsp;: ces pages sont à toi. Mets-y le nom que tu murmures encore dans la maison.</p>'
+      '<p>Ce livre n’est pas une histoire que l’on lit d’une traite. Ce sont quatre-vingts lettres, écrites par un chat qui n’est plus là, à celui ou celle qui l’a aimé.</p>'
+      '<p>Le chat n’a pas de nom, pas de race, pas de couleur de poil. Et la personne à qui il écrit n’a ni âge, ni visage. C’est voulu&nbsp;: ces pages sont à toi. Mets-y le nom que tu murmures encore dans la maison.</p>'
       '<p>Chaque lettre tient sur deux pages. Lis-en une, ou deux, ou dix. Pose le livre quand il le faut. Tu n’as pas à aller vite.</p>'
-      '<p>Chaque histoire est différente. Certaines lettres racontent une fin accompagnée&nbsp;; si la tienne n’a pas été ainsi, ou si tu n’as pas pu être là, passe celles qui ne te parlent pas, ou commence par la 59 et la 60.</p>'
+      '<p>Chaque histoire est différente. Certaines lettres racontent une fin accompagnée&nbsp;; si la tienne n’a pas été ainsi, ou si tu n’as pas pu être là, passe celles qui ne te parlent pas, ou commence par la 49 et la 60.</p>'
       '<p>Il n’y a rien à réussir ici. Seulement quelqu’un qui t’écrit.</p></div>')
     # TOC
     t='<div class="pgL"><h3 class="sec" style="margin-bottom:.15in">Les lettres</h3><div class="toc">'
