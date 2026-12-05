@@ -32,7 +32,6 @@ W=0.125+5.5+SPINE+5.5+0.125; H=8.75
 inner=f'<div style="position:absolute;left:0;top:0;width:{0.125+5.5}in;height:{H}in;overflow:hidden">{back(5.625,H)}</div>'
 inner+=f'<div style="position:absolute;left:{0.125+5.5+SPINE}in;top:0;width:{5.5+0.125}in;height:{H}in;overflow:hidden"><div style="position:relative;width:{5.625}in;height:{H}in">{front_inner(5.5,H)}</div></div>'
 inner+=f'<div style="position:absolute;left:{0.125+5.5}in;top:0;width:{SPINE}in;height:{H}in;background:{BG};"><div style="position:absolute;left:50%;top:50%;width:{H-1}in;height:{SPINE}in;line-height:{SPINE}in;margin-left:{-(H-1)/2}in;margin-top:{-SPINE/2}in;transform:rotate(90deg);text-align:center;color:{INK};font-size:13pt;white-space:nowrap">De là-haut, je t’écris &nbsp;·&nbsp; <span style="letter-spacing:2pt">YSALINE CORBIER</span></div></div>'
-inner+=f'<div style="position:absolute;left:{5.625-2.3-0.4}in;bottom:0.625in;width:2in;height:1.2in;background:#fff"></div>'
 page(W,H,inner,'cover_wrap.html')
 subprocess.run(['python3','-c',"from weasyprint import HTML;HTML('cover_wrap.html',base_url='.').write_pdf('../out/couverture_complete_brouillon.pdf')"],check=True)
 print('spine in',round(SPINE,3),'wrap',round(W,3),'x',H)
