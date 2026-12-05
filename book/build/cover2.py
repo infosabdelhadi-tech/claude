@@ -12,7 +12,7 @@ def front2(w,h,s=1.0,pad=0.0):
 <div style="position:absolute;left:0;right:{pad}in;bottom:{h*0.045}in;text-align:center;font-size:{17*s}pt;letter-spacing:{4*s}pt;color:#fbf1de">YSALINE CORBIER</div>'''
 def back2(w,h,s=1.0,l=0.6,r=0.6):
     return bg(BK,w,h)+f'''
-<div style="position:absolute;left:{l}in;right:{r}in;top:{h*0.08}in;background:rgba(255,248,236,.82);border-radius:{0.08*s}in;padding:{0.3*s}in {0.3*s}in;color:{TXT};font-size:{12*s}pt;line-height:1.45;text-align:center">
+<div style="position:absolute;left:{l}in;right:{r}in;top:{h*0.08}in;color:#1c1433;text-shadow:0 0 {6*s}pt rgba(255,240,225,.45);font-size:{12*s}pt;line-height:1.45;text-align:center">
 <div style="font-size:{15.5*s}pt;font-style:italic;margin-bottom:{0.18*s}in">« Je te laisse le croire, c’est une belle histoire. »</div>{BLURB}</div>'''
 def pdf(html,out): subprocess.run(['python3','-c',f"from weasyprint import HTML;HTML('{html}',base_url='.').write_pdf('{out}')"],check=True)
 # 1 separate trim pages
