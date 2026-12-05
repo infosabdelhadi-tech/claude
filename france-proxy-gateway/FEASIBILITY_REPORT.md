@@ -208,3 +208,8 @@ See TEST_PLAN.md.
 Phase 1 starts after the owner runs EXP-1 (no code) and shares the result, plus Xiaomi model,
 Android/HyperOS version. If EXP-1 unexpectedly shows tethered traffic *is* tunneled by the Xiaomi's
 VpnService on that firmware, Architecture A would be re-opened and this report revised.
+
+## 11. Target device facts (owner-supplied screenshots, 2026-12-05)
+- Client: Samsung Galaxy A04 SM-A045F/DS, Android 14 (API 34), One UI 6.1, kernel 4.19.191, security patch 2026-08-05.
+- Consequences: `isAlwaysOn()`/`isLockdownEnabled()` available (API 29+); Android 14 foreground-service-type rules apply to the client app; Samsung "switch to mobile data" behaviour to be tested in EXP-4.
+- Gateway: Xiaomi/Redmi model, Android and MIUI/HyperOS version **still unknown**.
