@@ -6,7 +6,7 @@
 **Format :** broché 5,5 × 8,5 in, papier crème, 188 pages, intérieur noir et blanc, finition mate
 **Dos :** 188 × 0,0025 in = 0,47 in → couverture complète 11,72 × 8,75 in (fond perdu inclus)
 **Prix conseillé :** 13,90 € (à vérifier dans la calculatrice KDP)
-**ISBN :** choisir l'ISBN gratuit KDP (rien à écrire dans la page de copyright ; ne PAS réutiliser celui du livre du chien)
+**ISBN :** choisir l'ISBN gratuit KDP (rien à écrire dans la page de copyright ; attribué : 9798149036844)
 
 ## Description Amazon (à coller)
 **« Tu crois m'avoir choisi. Je te laisse le croire. »**
