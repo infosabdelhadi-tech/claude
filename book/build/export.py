@@ -49,8 +49,7 @@ for (pn,pt,a,b,ep) in PARTS:
         d.add_page_break()
         for p in rp:para(p)
         para(l['close'],15,italic=True)
-        svg=cairosvg.svg2png(url=f'../art/{art.icon_for(n)}.svg',output_width=150,background_color='white')
-        pp=d.add_paragraph();pp.alignment=C;pp.add_run().add_picture(io.BytesIO(svg),width=Inches(.5))
+        import quotes;para('« '+typo(quotes.Q[n])+' »',13,align=C)
 d.add_page_break();para('Si ta peine est trop lourde',17,True,align=C)
 para("Perdre un animal que l’on aime est un vrai deuil. Parle-en à quelqu’un de proche, à ton vétérinaire, à un médecin ou à un psychologue.")
 para("En France, le 3114 est le numéro national de prévention du suicide : gratuit, 24 h/24 et 7 j/7. En cas de danger immédiat : 15 ou 112.")
@@ -73,7 +72,7 @@ for (pn,pt,a,bb,ep) in PARTS:
     c=ch(f'part{a}.xhtml',f'{pn} — {pt}',f'<h1 style="margin-top:20%">{pt}</h1><p class="v"><i>{pn} · Lettres {a} à {bb}</i></p><p class="ep">{typo(ep)}</p>')
     sub=[]
     for n in range(a,bb+1):
-        l=L[n];body=f'<p class="no">Lettre #{n}</p><h2>{l["title"]}</h2>'+''.join(f'<p>{p}</p>' for p in l['left']+l['right'])+f'<p class="c">{l["close"]}</p>'
+        l=L[n];body=f'<p class="no">Lettre #{n}</p><h2>{l["title"]}</h2>'+''.join(f'<p>{p}</p>' for p in l['left']+l['right'])+f'<p class="c">{l["close"]}</p><p class="v"><i>« '+typo(__import__('quotes').Q[n])+' »</i></p>'
         sub.append(ch(f'l{n}.xhtml',f'{n}. {l["title"]}',body))
     toc.append((epub.Section(f'{pn} — {pt}',c.file_name),[ (s) for s in [c]+sub]))
 ch('aide.xhtml','Si ta peine est trop lourde','<h2>Si ta peine est trop lourde</h2><p>Perdre un animal que l’on aime est un vrai deuil. Parle-en à quelqu’un de proche, à ton vétérinaire, à un médecin ou à un psychologue.</p><p>En France, le <b>3114</b> est le numéro national de prévention du suicide : gratuit, 24 h/24 et 7 j/7. En cas de danger immédiat : 15 ou 112.</p>')

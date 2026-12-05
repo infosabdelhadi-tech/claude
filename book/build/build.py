@@ -35,7 +35,7 @@ p{{margin:0 0 0.7em 0;text-align:justify;orphans:2;widows:2;hyphens:auto}}
 .lh .no{{font-weight:bold;font-size:0.8em;letter-spacing:1.5pt;text-transform:uppercase;display:block;color:#555}}
 .lh h2{{font-size:1.25em;font-weight:bold;margin:0.1em 0 0 0;line-height:1.2}}
 .close{{margin-top:1.1em;text-align:left;font-style:italic;font-size:1.08em}}
-.vigwrap{{text-align:center;margin-top:1.6em}}
+.qt{{text-align:center;font-style:italic;font-size:1.05em;line-height:1.4;margin:1.6em 0.25in 0;padding-top:1em;border-top:0.5pt solid #999;color:#333;}} .vigwrap{{text-align:center;margin-top:1.6em}}
 .vig{{height:auto;}}
 .ht{{margin-top:2.6in;font-size:20pt;letter-spacing:2pt;font-variant-caps:all-small-caps;text-transform:lowercase;text-align:center}}
 .tt{{margin-top:1.6in;text-align:center}}
@@ -66,11 +66,8 @@ def letter(n):
     h=f'<div class="letterL" id="l{n}"><div class="lh"><span class="no">Lettre&nbsp;#{n}</span><h2>{l["title"]}</h2></div>'
     h+=''.join(f'<p>{p}</p>' for p in l['left']+l['right'])
     h+=f'<p class="close">{l["close"]}</p>'
-    t=TIER.get(str(n),0)
-    if SIZES[t] is None: h+=f'<div class="vigwrap">{vignette(n)}</div>'
-    else:
-        d='sitdog' if n%2 else 'headdog'
-        h+=f'<div class="vigwrap" style="margin-top:1.0em"><img class="vig" src="../art/{d}.svg" style="width:{SIZES[t][0] if d=="sitdog" else SIZES[t][1]}in"></div>'
+    import quotes
+    h+=f'<div class="qt">« {typo(quotes.Q[n])} »</div>'
     return h+'</div>'
 def build():
     B=[]
@@ -94,7 +91,7 @@ def build():
     t+='</div></div>'
     B.append(t)
     for (pn,ptitle,a,b,ep) in PARTS:
-        B.append(f'<div class="pgL opL"><div class="pn">{pn}</div><h1>{ptitle}</h1><div class="rg">Lettres {a} à {b}</div><div style="margin-top:.5in">{vignette(a,0.9)}</div></div>')
+        B.append(f'<div class="pgL opL"><div class="pn">{pn}</div><h1>{ptitle}</h1><div class="rg">Lettres {a} à {b}</div></div>')
         B.append(f'<div class="pgR opR">{typo(ep)}</div>')
         for n in range(a,b+1): B.append(letter(n))
     prompts=["Écris-lui ce que tu n’as pas pu dire. Commence par son nom.","Raconte-lui un souvenir qui te fait sourire.","Dis-lui ce que sa présence t’a appris, et ce que tu emportes."]
