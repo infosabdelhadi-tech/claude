@@ -22,3 +22,10 @@ Toutes en 941×1672 px (format vertical 9:16), générées par IA : à déclarer
 - photo_16.png : assis sur une colline, ciel lavande, grand espace libre en haut
 - photo_17.png : assis sur un ponton, ciel orange, marguerites
 - photo_18.png : assis sur une colline brumeuse, marguerites
+- photo_19.png : chien blanc-crème debout sur une colline enneigée, regarde le soleil levant (ciel rose/bleu)
+- photo_20.png : chien bouclé couché dans un pré fleuri sous un arbre, regarde le soleil
+- photo_21.png : chien blanc et roux de dos assis sur une plage au coucher du soleil, traces de pattes
+- photo_22.png : golden retriever de dos au bord d'un lac de montagne, ciel violet/rose
+- photo_23.png : chien de dos assis sur un pont de pierre fleuri au coucher du soleil
+- photo_24.png : border collie noir et blanc regarde vers un rayon de soleil dans une forêt brumeuse
+(Les planches 3 et suivantes sont des planches-contact à titre d'aperçu : ne pas utiliser en vidéo.)
