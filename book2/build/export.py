@@ -37,7 +37,7 @@ para('© 2026 '+AUTHOR+'. Tous droits réservés.',10)
 para('Première édition, 2026. Publié de manière indépendante.',10)
 d.add_page_break()
 para('Avant les lettres',17,True,align=C)
-for t in ["Ce livre n’est pas une histoire que l’on lit d’une traite. Ce sont quatre-vingts lettres, écrites par un chien qui n’est plus là, à celui ou celle qui l’a aimé.","Le chien n’a pas de nom, pas de race, pas de couleur de poil. Et la personne à qui il écrit n’a ni âge, ni visage. C’est voulu : ces pages sont à vous.","Chaque lettre tient sur deux pages. Lisez-en une, ou deux, ou dix. Vous n’avez pas à aller vite."]: para(t)
+for t in ["Ce livre n’est pas une histoire que l’on lit d’une traite. Ce sont quatre-vingts lettres, écrites par un chat qui n’est plus là, à celui ou celle qui l’a aimé.","Le chat n’a pas de nom, pas de race, pas de couleur de poil. Et la personne à qui il écrit n’a ni âge, ni visage. C’est voulu : ces pages sont à vous.","Chaque lettre tient sur deux pages. Lisez-en une, ou deux, ou dix. Vous n’avez pas à aller vite."]: para(t)
 for (pn,pt,a,b,ep) in PARTS:
     d.add_page_break();para('');para('');para('');para(pn.upper(),11,align=C);para(pt,30,True,align=C);para(f'Lettres {a} à {b}',12,italic=True,align=C)
     d.add_page_break();para('');para('');para('');para('');para(typo(ep),15,italic=True,align=C)
@@ -58,7 +58,7 @@ para("À propos de l’autrice",14,True);para("Ysaline Corbier écrit des textes
 d.save('../out/livre_editable.docx')
 # ---------- EPUB ----------
 from ebooklib import epub
-b=epub.EpubBook();b.set_identifier('de-la-haut-je-t-ecris');b.set_title(TITLE);b.set_language('fr');b.add_author(AUTHOR)
+b=epub.EpubBook();b.set_identifier('sur-le-rebord-du-ciel-je-t-ecris');b.set_title(TITLE);b.set_language('fr');b.add_author(AUTHOR)
 css=epub.EpubItem(uid='css',file_name='style.css',media_type='text/css',content='body{font-family:serif;line-height:1.5}h1,h2,h3{text-align:center}p{text-indent:0;margin:0 0 .8em}.c{font-style:italic;margin-top:1.2em}.v{text-align:center}.ep{text-align:center;font-style:italic;margin-top:30%}.no{text-align:center;font-size:.8em;letter-spacing:.15em;text-transform:uppercase}')
 b.add_item(css)
 cov=open('../out/couverture_kindle.jpg','rb').read();b.set_cover('cover.jpg',cov)
@@ -66,7 +66,7 @@ chs=[];
 def ch(fn,title,body):
     c=epub.EpubHtml(title=title,file_name=fn,lang='fr');c.content=f'<html><body>{body}</body></html>';c.add_item(css);b.add_item(c);chs.append(c);return c
 ch('title.xhtml','Titre',f'<h1 style="margin-top:20%">{TITLE}</h1><p class="v"><i>{SUB}</i></p><p class="v">{AUTHOR}</p><p class="v" style="margin-top:3em;font-size:.8em">© 2026 {AUTHOR}. Tous droits réservés.</p>')
-ch('avant.xhtml','Avant les lettres','<h2>Avant les lettres</h2><p>Ce livre n’est pas une histoire que l’on lit d’une traite. Ce sont quatre-vingts lettres, écrites par un chien qui n’est plus là, à celui ou celle qui l’a aimé.</p><p>Le chien n’a pas de nom, pas de race, pas de couleur de poil. Et la personne à qui il écrit n’a ni âge, ni visage. C’est voulu : ces pages sont à vous.</p><p>Lisez-en une, ou deux, ou dix. Vous n’avez pas à aller vite.</p>')
+ch('avant.xhtml','Avant les lettres','<h2>Avant les lettres</h2><p>Ce livre n’est pas une histoire que l’on lit d’une traite. Ce sont quatre-vingts lettres, écrites par un chat qui n’est plus là, à celui ou celle qui l’a aimé.</p><p>Le chat n’a pas de nom, pas de race, pas de couleur de poil. Et la personne à qui il écrit n’a ni âge, ni visage. C’est voulu : ces pages sont à vous.</p><p>Lisez-en une, ou deux, ou dix. Vous n’avez pas à aller vite.</p>')
 toc=[];spine=['nav'] if False else []
 for (pn,pt,a,bb,ep) in PARTS:
     c=ch(f'part{a}.xhtml',f'{pn} — {pt}',f'<h1 style="margin-top:20%">{pt}</h1><p class="v"><i>{pn} · Lettres {a} à {bb}</i></p><p class="ep">{typo(ep)}</p>')
