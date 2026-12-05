@@ -61,27 +61,29 @@ h3.sec{{text-align:center;font-size:17pt;margin:0.2in 0 0.3in;font-weight:bold}}
 import json
 TIER=json.load(open('tier.json')) if os.path.exists('tier.json') else {}
 SIZES={0:(2.1,1.6),1:(1.5,1.15),2:(1.0,0.8),3:None}
+INTRO={"Première partie":"Il y a toujours un premier jour. Le mien sentait la peur, le carton et la promesse.","Deuxième partie":"Les jours ordinaires sont ceux qu'on regrette le plus. Je te les rends, un à un.","Troisième partie":"Le temps a commencé à marcher plus doucement. Nous avons marché avec lui.","Quatrième partie":"Ces lettres sont les plus difficiles. Lis-les quand tu le peux, ou ne les lis pas.","Cinquième partie":"La vie continue, autrement. Je continue de t'écrire, et toi, de vivre."}
 def letter(n):
     l=L[n]
     h=f'<div class="letterL" id="l{n}"><div class="lh"><span class="no">Lettre&nbsp;#{n}</span><h2>{l["title"]}</h2></div>'
     h+=''.join(f'<p>{p}</p>' for p in l['left']+l['right'])
     h+=f'<p class="close">{l["close"]}</p>'
     import quotes
-    h+=f'<div class="qt">« {typo(quotes.Q[n])} »</div>'
+    h+=f'<div class="qt">«\u00a0{typo(quotes.Q[n])}\u00a0»</div>'
     return h+'</div>'
 def build():
     B=[]
     B.append(f'<div class="pgR"><div class="ht">{esc(TITLE)}</div></div>')
     B.append('<div class="pgL"></div>')
     B.append(f'<div class="pgR tt"><h1>{esc(TITLE)}</h1><div class="sub">{esc(SUB)}</div><div class="au">{AUTHOR}</div></div>')
-    B.append(f'<div class="pgL sm small" style="padding-top:5.2in"><p>© 2026 {AUTHOR}. Tous droits réservés.</p><p>Aucune partie de ce livre ne peut être reproduite sans l’autorisation écrite de l’autrice, sauf brèves citations dans un article ou une critique.</p><p>Ce livre est une œuvre littéraire. Le chien qui écrit n’a ni nom ni race&nbsp;: c’est le vôtre.</p><p>Illustrations originales de l’autrice.<br>Première édition, 2026. Publié de manière indépendante.</p></div>')
+    B.append(f'<div class="pgL sm small" style="padding-top:5.2in"><p>© 2026 {AUTHOR}. Tous droits réservés.</p><p>Aucune partie de ce livre ne peut être reproduite sans l’autorisation écrite de l’autrice, sauf brèves citations dans un article ou une critique.</p><p>Ce livre est une œuvre littéraire. Le chien qui écrit n’a ni nom ni race&nbsp;: c’est le tien.</p><p>Première édition, 2026. Publié de manière indépendante.</p></div>')
     B.append('<div class="pgR center" style="padding-top:2.6in"><p style="text-align:center;font-style:italic;font-size:16pt">Pour</p><div style="width:2.6in;margin:.5in auto 0;border-bottom:0.8pt solid #444;height:.1in"></div><p style="text-align:center;margin-top:.8in;font-style:italic">et pour tous ceux qui attendent encore<br>un pas derrière la porte.</p></div>')
     B.append('<div class="pgL center"><div style="margin-top:.9in;text-align:center;font-style:italic">Son nom, et sa photo</div><div class="frame"></div><p class="center" style="font-style:italic;font-size:11pt">Colle ici une photo, ou dessine-le.</p></div>')
     B.append('<div class="pgR"><h3 class="sec">Avant les lettres</h3>'
       '<p>Ce livre n’est pas une histoire que l’on lit d’une traite. Ce sont quatre-vingts lettres, écrites par un chien qui n’est plus là, à celui ou celle qui l’a aimé.</p>'
-      '<p>Le chien n’a pas de nom, pas de race, pas de couleur de poil. Et la personne à qui il écrit n’a ni âge, ni visage. C’est voulu&nbsp;: ces pages sont à vous. Mettez-y le nom que vous murmurez encore dans la maison.</p>'
-      '<p>Chaque lettre tient sur deux pages. Lisez-en une, ou deux, ou dix. Posez le livre quand il faut. Vous n’avez pas à aller vite.</p>'
-      '<p>Il n’y a rien à réussir ici. Seulement quelqu’un qui vous écrit.</p></div>')
+      '<p>Le chien n’a pas de nom, pas de race, pas de couleur de poil. Et la personne à qui il écrit n’a ni âge, ni visage. C’est voulu&nbsp;: ces pages sont à toi. Mets-y le nom que tu murmures encore dans la maison.</p>'
+      '<p>Chaque lettre tient sur deux pages. Lis-en une, ou deux, ou dix. Pose le livre quand il le faut. Tu n’as pas à aller vite.</p>'
+      '<p>Chaque histoire est différente. Certaines lettres racontent une fin accompagnée&nbsp;; si la tienne n’a pas été ainsi, ou si tu n’as pas pu être là, passe celles qui ne te parlent pas, ou commence par la 59 et la 60.</p>'
+      '<p>Il n’y a rien à réussir ici. Seulement quelqu’un qui t’écrit.</p></div>')
     # TOC
     t='<div class="pgL"><h3 class="sec" style="margin-bottom:.15in">Les lettres</h3><div class="toc">'
     for (pn,ptitle,a,b,ep) in PARTS:
@@ -91,20 +93,24 @@ def build():
     t+='</div></div>'
     B.append(t)
     for (pn,ptitle,a,b,ep) in PARTS:
-        B.append(f'<div class="pgL opL"><div class="pn">{pn}</div><h1>{ptitle}</h1><div class="rg">Lettres {a} à {b}</div></div>')
+        B.append(f'<div class="pgL opL"><div class="pn">{pn}</div><h1>{ptitle}</h1><div class="rg">Lettres {a} à {b}</div><p style="font-style:italic;text-align:center;font-size:12pt;margin:.5in .3in 0">{typo(INTRO[pn])}</p></div>')
         B.append(f'<div class="pgR opR">{typo(ep)}</div>')
         for n in range(a,b+1): B.append(letter(n))
-    prompts=["Écris-lui ce que tu n’as pas pu dire. Commence par son nom.","Raconte-lui un souvenir qui te fait sourire.","Dis-lui ce que sa présence t’a appris, et ce que tu emportes."]
     nl=int((6.95*72)/(FS*LH*1.15))-1
-    for i,p in enumerate(prompts):
-        B.append(f'<div class="pgL" style="page:num"><h3 class="sec">Ta lettre à toi</h3><p style="text-align:center;font-style:italic">{typo(p)}</p>'+'<div class="rule"></div>'*(nl-6)+'</div>')
+    def pg(title,lines,k): return f'<div class="pgL" style="page:num"><h3 class="sec">{title}</h3>'+''.join(f'<p style="margin:.1em 0;font-style:italic;font-size:11.5pt">{typo(x)}</p><div class="rule"></div>' for x in lines)+'<div class="rule"></div>'*k+'</div>'
+    f1=["Son nom :","Arrivé(e) chez moi le :","Parti(e) le :","Ce qu’il ou elle aimait le plus :","Son endroit préféré :","Sa manie la plus drôle :","Le mot qu’il ou elle comprenait toujours :","Son odeur, je m’en souviens comme de :"]
+    f2=["Le jour où…","Ce soir-là…","La fois où…"]
+    f3=["Commence par une de ces phrases, ou par la tienne :","« Ce que je ne t’ai pas dit, c’est… »","« Si tu pouvais me voir aujourd’hui, tu verrais… »","« Merci d’avoir… »"]
+    for ti,lines in (("Fiche souvenir",f1),("Nos trois souvenirs",f2),("Ta lettre à toi",f3)):
+        k=max(0,nl-2*len(lines)-3)
+        B.append(f'<div class="pgL" style="page:num"><h3 class="sec">{ti}</h3>'+''.join(f'<p style="margin:.1em 0;font-style:italic;font-size:11.5pt">{typo(x)}</p><div class="rule"></div>' for x in lines)+'<div class="rule"></div>'*k+'</div>')
         B.append('<div class="pgR" style="page:num">'+'<div class="rule"></div>'*nl+'</div>')
     B.append('<div class="pgL"><h3 class="sec">Si ta peine est trop lourde</h3>'
       '<p>Perdre un animal que l’on aime est un vrai deuil. Il n’y a pas de « bonne » durée, ni de « bonne » façon de le vivre.</p>'
-      '<p>Parle-en à quelqu’un de proche, à ton vétérinaire, à un médecin ou à un psychologue. Tu n’as pas à porter cela seul.</p>'
+      '<p>Parle-en à quelqu’un de proche, à ton vétérinaire, à ton médecin ou à un psychologue. Tu n’as pas à porter cela seul ou seule.</p><p>Ce livre ne remplace pas un accompagnement par un professionnel de santé.</p>'
       '<p>Si tu as des pensées sombres ou l’envie d’en finir, en France, le <b>3114</b> est le numéro national de prévention du suicide&nbsp;: gratuit, joignable 24&nbsp;h/24 et 7&nbsp;j/7. En cas de danger immédiat, appelle le <b>15</b> ou le <b>112</b>.</p></div>')
     B.append('<div class="pgR"><h3 class="sec">Merci</h3><p>Merci d’avoir lu ces lettres jusqu’au bout, lentement ou par morceaux.</p><p>Merci à celles et ceux qui ouvrent leur maison à un animal, le jour où il arrive et le jour où il part.</p>'
-      '<h3 class="sec" style="margin-top:.5in;font-size:14pt">À propos de l’autrice</h3><p>Ysaline Corbier écrit des textes courts, tendres et sincères pour celles et ceux qui ont aimé un animal. <i>De là-haut, je t’écris</i> est son premier livre.</p>'
+      '<h3 class="sec" style="margin-top:.5in;font-size:14pt">À propos de l’autrice</h3><p>Ysaline Corbier écrit des textes courts, tendres et sincères pour celles et ceux qui ont aimé un animal.</p>'
       '<p style="margin-top:.3in;font-style:italic">Si ces lettres t’ont fait du bien, un avis sur Amazon aidera d’autres personnes à les trouver. Merci.</p></div>')
     B.append('<div class="pgL"></div>')
     return ''.join(B)
