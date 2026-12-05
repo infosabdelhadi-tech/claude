@@ -29,8 +29,10 @@ def load():
             rp=paras('\n'.join(rt))
             L[int(n)]=dict(n=int(n),title=typo(title),left=lp,right=rp,close=close)
     for blk in re.split(r'(?m)^=(\d+)\n',open('../src/ext.txt',encoding='utf8').read())[1:] and []: pass
-    parts=re.split(r'(?m)^=(\d+)\n',open('../src/ext.txt',encoding='utf8').read())
-    for i in range(1,len(parts),2):
-        n=int(parts[i]); ps=[typo(p.strip()) for p in parts[i+1].strip().split('\n\n') if p.strip()]
-        L[n]['left']=L[n]['left']+ps
+    parts=re.split(r'(?m)^=(\d+)( end)?\n',open('../src/ext.txt',encoding='utf8').read())
+    for i in range(1,len(parts),3):
+        n=int(parts[i]); ps=[typo(p.strip()) for p in parts[i+2].strip().split('\n\n') if p.strip()]
+        if parts[i+1]:
+            allp=L[n]['left']+L[n]['right']; L[n]['left']=allp[:-1]+ps; L[n]['right']=allp[-1:]
+        else: L[n]['left']=L[n]['left']+ps
     return L
