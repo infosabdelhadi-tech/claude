@@ -58,13 +58,20 @@ h3.sec{{text-align:center;font-size:17pt;margin:0.2in 0 0.3in;font-weight:bold}}
 .rule{{border-bottom:0.6pt solid #888;height:{FS*LH*1.15}pt}}
 .frame{{border:0.8pt solid #444;height:3.6in;margin:0.4in 0.3in 0.3in;}}
 """
+import json
+TIER=json.load(open('tier.json')) if os.path.exists('tier.json') else {}
+SIZES={0:(2.1,1.6),1:(1.5,1.15),2:(1.0,0.8),3:None}
 def letter(n):
-    l=L[n]; lp,rp=balance(l)
+    l=L[n]
     h=f'<div class="letterL" id="l{n}"><div class="lh"><span class="no">Lettre&nbsp;#{n}</span><h2>{l["title"]}</h2></div>'
-    h+=''.join(f'<p>{p}</p>' for p in lp)+'</div>'
-    h+='<div class="letterR">'+''.join(f'<p>{p}</p>' for p in rp)
-    h+=f'<p class="close">{l["close"]}</p><div class="vigwrap">{vignette(n)}</div></div>'
-    return h
+    h+=''.join(f'<p>{p}</p>' for p in l['left']+l['right'])
+    h+=f'<p class="close">{l["close"]}</p>'
+    t=TIER.get(str(n),0)
+    if SIZES[t] is None: h+=f'<div class="vigwrap">{vignette(n)}</div>'
+    else:
+        d='sitdog' if n%2 else 'headdog'
+        h+=f'<div class="vigwrap" style="margin-top:1.0em"><img class="vig" src="../art/{d}.svg" style="width:{SIZES[t][0] if d=="sitdog" else SIZES[t][1]}in"></div>'
+    return h+'</div>'
 def build():
     B=[]
     B.append(f'<div class="pgR"><div class="ht">{esc(TITLE)}</div></div>')
