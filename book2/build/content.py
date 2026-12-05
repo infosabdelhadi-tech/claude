@@ -1,13 +1,13 @@
 import re,glob
-TITLE="De là-haut, je t'écris"
-SUB="80 lettres d'un chien à celui qui l'a aimé"
+TITLE="Sur le rebord du ciel, je t'écris"
+SUB="80 lettres d'un chat à celui qui l'a aimé"
 AUTHOR="Ysaline Corbier"
 PARTS=[
- ("Première partie","La rencontre",1,12,"Tout a commencé par une porte qui s'ouvre."),
- ("Deuxième partie","Nos années",13,36,"Les jours ordinaires sont les plus grands."),
- ("Troisième partie","Le ralentissement",37,52,"Ralentir, c'est une autre façon d'avancer ensemble."),
- ("Quatrième partie","L'adieu",53,62,"Aimer, c'est aussi savoir porter l'adieu."),
- ("Cinquième partie","Là-haut",63,80,"Là-haut, toutes les portes sont ouvertes."),
+ ("Première partie","Ce que je n'ai jamais dit",1,16,"Un chat dit tout, mais jamais comme on l'attend."),
+ ("Deuxième partie","Les saisons de nous deux",17,32,"Les jours ordinaires sont les plus grands."),
+ ("Troisième partie","Le seuil",33,48,"Ralentir, c'est une autre façon d'être ensemble."),
+ ("Quatrième partie","De l'autre côté de la fenêtre",49,64,"Là-haut, j'aime à croire que les fenêtres restent ouvertes."),
+ ("Cinquième partie","Continue",65,80,"Je t'écris encore. Toi, vis."),
 ]
 def typo(s):
     s=s.replace("'", "’")
