@@ -1,0 +1,9 @@
+{
+  "_note": "Voice IDs come from your ElevenLabs workspace (creative_list_voices). Never put API keys here.",
+  "defaults": {"model_id": "eleven_v4", "output_format": "mp3_44100_128", "stability": 0.5, "similarity_boost": 0.75, "style": 0.2, "use_speaker_boost": true, "max_chars_per_request": 2500},
+  "voices": {
+    "fr-female-helene": {"voice_id": "LsFknTeO2wkC5C1tvgl5", "language": "fr", "gender": "female", "description": "Hélène - Graceful and Soothing (workspace voice, audiobook/poetry)"},
+    "fr-male-etienne":  {"voice_id": "28g18gLBPM5HBXcFXSdL", "language": "fr", "gender": "male",   "description": "Etienne - Rich and Velvety (library voice)"}
+  },
+  "per_language_default": {"fr": "fr-female-helene"}
+}
