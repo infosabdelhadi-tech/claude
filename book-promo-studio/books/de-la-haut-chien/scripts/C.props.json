@@ -1,0 +1,155 @@
+{
+ "variant": "C",
+ "durationSec": 15.05,
+ "hookEnd": 0.8,
+ "revealStart": 4.7,
+ "hook": {
+  "lines": [],
+  "background": "books/de-la-haut-chien/assets/scenes/hook-C.jpg"
+ },
+ "reading": [
+  {
+   "page": "books/de-la-haut-chien/pages/page-177.png",
+   "rects": [
+    {
+     "x0": 0.27659564548068577,
+     "y0": 0.8434317595039318,
+     "x1": 0.7980268844450363,
+     "y1": 0.8674508886399612
+    },
+    {
+     "x0": 0.3428048798532197,
+     "y0": 0.8770592384089052,
+     "x1": 0.6734740132033222,
+     "y1": 0.9010783675449346
+    }
+   ],
+   "passage": "Un jour, le souvenir cesse de blesser et commence à réchauffer.",
+   "start": 0.9,
+   "end": 4.3
+  }
+ ],
+ "reveal": {
+  "cover": "books/de-la-haut-chien/assets/cover-front.jpg",
+  "message": "80 lettres d’un chien à celui qui l’a aimé",
+  "cta": "Découvre le livre sur Amazon"
+ },
+ "words": [
+  {
+   "text": "« Un",
+   "start": 0.12,
+   "end": 0.16
+  },
+  {
+   "text": "jour,",
+   "start": 0.24,
+   "end": 0.8
+  },
+  {
+   "text": "le",
+   "start": 0.88,
+   "end": 0.96
+  },
+  {
+   "text": "souvenir",
+   "start": 1.04,
+   "end": 1.44
+  },
+  {
+   "text": "cesse",
+   "start": 1.52,
+   "end": 1.76
+  },
+  {
+   "text": "de",
+   "start": 1.84,
+   "end": 1.92
+  },
+  {
+   "text": "blesser",
+   "start": 2.04,
+   "end": 2.4
+  },
+  {
+   "text": "et",
+   "start": 2.72,
+   "end": 2.88
+  },
+  {
+   "text": "commence",
+   "start": 2.96,
+   "end": 3.2
+  },
+  {
+   "text": "à",
+   "start": 3.28,
+   "end": 3.333
+  },
+  {
+   "text": "réchauffer. »",
+   "start": 3.387,
+   "end": 4.752
+  },
+  {
+   "text": "« De",
+   "start": 4.848,
+   "end": 4.88
+  },
+  {
+   "text": "là-haut,",
+   "start": 4.96,
+   "end": 5.44
+  },
+  {
+   "text": "je",
+   "start": 5.52,
+   "end": 5.6
+  },
+  {
+   "text": "t'écris »,",
+   "start": 5.64,
+   "end": 6.52
+  },
+  {
+   "text": "de",
+   "start": 6.56,
+   "end": 6.64
+  },
+  {
+   "text": "Ysaline",
+   "start": 6.72,
+   "end": 7.2
+  },
+  {
+   "text": "Corbier.",
+   "start": 7.32,
+   "end": 8.08
+  },
+  {
+   "text": "Découvre",
+   "start": 8.12,
+   "end": 8.56
+  },
+  {
+   "text": "le",
+   "start": 8.6,
+   "end": 8.64
+  },
+  {
+   "text": "livre",
+   "start": 8.72,
+   "end": 9.04
+  },
+  {
+   "text": "sur",
+   "start": 9.12,
+   "end": 9.2
+  },
+  {
+   "text": "Amazon.",
+   "start": 9.28,
+   "end": 10.0
+  }
+ ],
+ "audio": "books/de-la-haut-chien/audio/C.mp3"
+}

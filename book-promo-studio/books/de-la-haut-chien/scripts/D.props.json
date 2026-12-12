@@ -1,0 +1,235 @@
+{
+ "variant": "D",
+ "durationSec": 16.4,
+ "hookEnd": 4.4,
+ "revealStart": 10.4,
+ "hook": {
+  "lines": [],
+  "background": "books/de-la-haut-chien/assets/scenes/hook-D.jpg"
+ },
+ "reading": [
+  {
+   "page": "books/de-la-haut-chien/pages/page-091.png",
+   "rects": [
+    {
+     "x0": 0.1454545512343898,
+     "y0": 0.3091706668629366,
+     "x1": 0.8724832245797822,
+     "y1": 0.3338755439309513
+    },
+    {
+     "x0": 0.1454545512343898,
+     "y0": 0.34622947842467067,
+     "x1": 0.2659514841407236,
+     "y1": 0.37093435549268533
+    }
+   ],
+   "passage": "Merci d’avoir fait semblant que c’était toi qui t’essoufflais.",
+   "start": 4.7,
+   "end": 7.3
+  }
+ ],
+ "reveal": {
+  "cover": "books/de-la-haut-chien/assets/cover-front.jpg",
+  "message": "80 lettres d’un chien à celui qui l’a aimé",
+  "cta": "Découvre le livre sur Amazon"
+ },
+ "words": [
+  {
+   "text": "Ce",
+   "start": 0.0,
+   "end": 0.16
+  },
+  {
+   "text": "que",
+   "start": 0.2,
+   "end": 0.24
+  },
+  {
+   "text": "ton",
+   "start": 0.32,
+   "end": 0.48
+  },
+  {
+   "text": "chien",
+   "start": 0.56,
+   "end": 0.72
+  },
+  {
+   "text": "n'a",
+   "start": 0.8,
+   "end": 1.04
+  },
+  {
+   "text": "jamais",
+   "start": 1.12,
+   "end": 1.36
+  },
+  {
+   "text": "pu",
+   "start": 1.4,
+   "end": 1.44
+  },
+  {
+   "text": "te",
+   "start": 1.52,
+   "end": 1.68
+  },
+  {
+   "text": "dire…",
+   "start": 1.84,
+   "end": 2.48
+  },
+  {
+   "text": "Dans",
+   "start": 2.56,
+   "end": 2.64
+  },
+  {
+   "text": "ce",
+   "start": 2.72,
+   "end": 2.8
+  },
+  {
+   "text": "livre,",
+   "start": 2.88,
+   "end": 3.44
+  },
+  {
+   "text": "il",
+   "start": 3.52,
+   "end": 3.6
+  },
+  {
+   "text": "te",
+   "start": 3.68,
+   "end": 3.76
+  },
+  {
+   "text": "le",
+   "start": 3.8,
+   "end": 3.84
+  },
+  {
+   "text": "dit.",
+   "start": 3.92,
+   "end": 4.16
+  },
+  {
+   "text": "« Merci",
+   "start": 4.72,
+   "end": 5.0
+  },
+  {
+   "text": "d'avoir",
+   "start": 5.04,
+   "end": 5.28
+  },
+  {
+   "text": "fait",
+   "start": 5.36,
+   "end": 5.44
+  },
+  {
+   "text": "semblant",
+   "start": 5.52,
+   "end": 5.84
+  },
+  {
+   "text": "que",
+   "start": 5.88,
+   "end": 5.92
+  },
+  {
+   "text": "c'était",
+   "start": 6.0,
+   "end": 6.24
+  },
+  {
+   "text": "toi",
+   "start": 6.32,
+   "end": 6.4
+  },
+  {
+   "text": "qui",
+   "start": 6.48,
+   "end": 6.56
+  },
+  {
+   "text": "t'essoufflais. »",
+   "start": 6.6,
+   "end": 7.627
+  },
+  {
+   "text": "Quatre-vingts",
+   "start": 7.653,
+   "end": 8.08
+  },
+  {
+   "text": "lettres",
+   "start": 8.16,
+   "end": 8.4
+  },
+  {
+   "text": "d'un",
+   "start": 8.44,
+   "end": 8.56
+  },
+  {
+   "text": "chien",
+   "start": 8.72,
+   "end": 8.96
+  },
+  {
+   "text": "à",
+   "start": 9.04,
+   "end": 9.12
+  },
+  {
+   "text": "celui",
+   "start": 9.2,
+   "end": 9.44
+  },
+  {
+   "text": "qui",
+   "start": 9.52,
+   "end": 9.6
+  },
+  {
+   "text": "l'a",
+   "start": 9.68,
+   "end": 9.76
+  },
+  {
+   "text": "aimé.",
+   "start": 9.84,
+   "end": 10.28
+  },
+  {
+   "text": "Découvre",
+   "start": 10.48,
+   "end": 10.88
+  },
+  {
+   "text": "le",
+   "start": 10.96,
+   "end": 11.04
+  },
+  {
+   "text": "livre",
+   "start": 11.16,
+   "end": 11.36
+  },
+  {
+   "text": "sur",
+   "start": 11.44,
+   "end": 11.6
+  },
+  {
+   "text": "Amazon.",
+   "start": 11.88,
+   "end": 12.4
+  }
+ ],
+ "audio": "books/de-la-haut-chien/audio/D.mp3"
+}
