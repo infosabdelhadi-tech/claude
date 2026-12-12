@@ -1,0 +1,28 @@
+import React from 'react';
+import {AbsoluteFill, Img, staticFile, useCurrentFrame, useVideoConfig, interpolate} from 'remotion';
+import {PromoProps, SAFE} from '../utils/types';
+import {serif, colors} from '../utils/theme';
+
+export const Hook: React.FC<{hook: PromoProps['hook']; length: number}> = ({hook, length}) => {
+  const frame = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const zoom = interpolate(frame, [0, length * fps], [1.04, 1.16]);
+  return (
+    <AbsoluteFill style={{background: colors.night}}>
+      {hook.background && (
+        <AbsoluteFill style={{transform: `scale(${zoom})`}}>
+          <Img src={staticFile(hook.background)} style={{width: '100%', height: '100%', objectFit: 'cover'}} />
+        </AbsoluteFill>
+      )}
+      <AbsoluteFill style={{background: 'linear-gradient(180deg,rgba(0,0,0,.35),rgba(0,0,0,.15) 40%,rgba(0,0,0,.6))'}} />
+      <AbsoluteFill style={{justifyContent: 'center', padding: `${SAFE.top}px ${SAFE.side}px ${SAFE.bottom}px`}}>
+        {hook.lines.map((l, i) => {
+          const o = interpolate(frame, [i * 0.9 * fps, i * 0.9 * fps + 10], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+          return <div key={i} style={{fontFamily: serif, fontStyle: 'italic', fontWeight: 600, fontSize: 96, lineHeight: 1.15,
+            color: '#fff', textAlign: 'center', opacity: o, transform: `translateY(${(1 - o) * 24}px)`, marginBottom: 28,
+            textShadow: '0 4px 22px rgba(0,0,0,.8)'}}>{l}</div>;
+        })}
+      </AbsoluteFill>
+    </AbsoluteFill>
+  );
+};
