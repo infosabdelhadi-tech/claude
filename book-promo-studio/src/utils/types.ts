@@ -15,7 +15,7 @@ export type PromoProps = {
   durationSec: number;
   hookEnd: number;        // end of Scene A
   revealStart: number;    // start of Scene C
-  hook: {lines: string[]; background?: string}; // background: image under public/
+  hook: {lines: string[]; background?: string; fit?: 'cover' | 'blur'}; // blur = whole image over a blurred copy (non-9:16 sources) // background: image under public/
   reading: PageHighlight[];
   reveal: {cover: string; message: string; cta: string};
   words: Word[];          // narration word timing -> animated subtitles

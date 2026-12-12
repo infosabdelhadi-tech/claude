@@ -1,0 +1,26 @@
+{
+ "F": {
+  "script": "A",
+  "hook_image": "hook-F.jpg"
+ },
+ "G": {
+  "script": "D",
+  "hook_image": "hook-G.jpg"
+ },
+ "H": {
+  "script": "C",
+  "hook_image": "hook-H.jpg"
+ },
+ "I": {
+  "script": "E",
+  "hook_image": "hook-I.jpg"
+ },
+ "J": {
+  "script": "B",
+  "hook_image": "hook-J.jpg"
+ },
+ "K": {
+  "script": "A",
+  "hook_image": "hook-K.jpg"
+ }
+}

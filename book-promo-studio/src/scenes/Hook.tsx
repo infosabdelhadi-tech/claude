@@ -12,7 +12,12 @@ export const Hook: React.FC<{hook: PromoProps['hook']; length: number}> = ({hook
     <AbsoluteFill style={{background: colors.night}}>
       {hook.background && (
         <AbsoluteFill style={{transform: `scale(${zoom})`}}>
-          {/\.(mp4|mov|webm)$/i.test(hook.background)
+          {hook.fit === 'blur' ? (
+            <>
+              <Img src={staticFile(hook.background)} style={{position: 'absolute', inset: -80, width: 'calc(100% + 160px)', height: 'calc(100% + 160px)', objectFit: 'cover', filter: 'blur(40px) brightness(.65)'}} />
+              <Img src={staticFile(hook.background)} style={{position: 'absolute', left: 0, top: 170, width: '100%', objectFit: 'cover', boxShadow: '0 30px 80px rgba(0,0,0,.6)'}} />
+            </>
+          ) : /\.(mp4|mov|webm)$/i.test(hook.background)
             ? <OffthreadVideo src={staticFile(hook.background)} muted style={{width: '100%', height: '100%', objectFit: 'cover'}} />
             : <Img src={staticFile(hook.background)} style={{width: '100%', height: '100%', objectFit: 'cover'}} />}
         </AbsoluteFill>

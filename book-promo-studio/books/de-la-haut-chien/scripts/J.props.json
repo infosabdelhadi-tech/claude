@@ -1,0 +1,261 @@
+{
+ "variant": "B",
+ "durationSec": 16.9,
+ "hookEnd": 4.7,
+ "revealStart": 10.9,
+ "hook": {
+  "lines": [],
+  "background": "books/de-la-haut-chien/assets/scenes/hook-J.jpg",
+  "fit": "cover"
+ },
+ "reading": [
+  {
+   "page": "books/de-la-haut-chien/pages/page-125.png",
+   "rects": [
+    {
+     "x0": 0.22804680255928425,
+     "y0": 0.8434317595039318,
+     "x1": 0.8465851292465673,
+     "y1": 0.8674508886399612
+    },
+    {
+     "x0": 0.43788748076467804,
+     "y0": 0.8770592384089052,
+     "x1": 0.5783884453051018,
+     "y1": 0.9010783675449346
+    }
+   ],
+   "passage": "Ce que tu as fait par amour ne peut pas être une faute.",
+   "start": 4.9,
+   "end": 8.1
+  }
+ ],
+ "reveal": {
+  "cover": "books/de-la-haut-chien/assets/cover-front.jpg",
+  "message": "80 lettres d’un chien à celui qui l’a aimé",
+  "cta": "Découvre le livre sur Amazon"
+ },
+ "words": [
+  {
+   "text": "Tu",
+   "start": 0.0,
+   "end": 0.16
+  },
+  {
+   "text": "te",
+   "start": 0.24,
+   "end": 0.32
+  },
+  {
+   "text": "demandes",
+   "start": 0.44,
+   "end": 0.6
+  },
+  {
+   "text": "encore",
+   "start": 0.64,
+   "end": 0.88
+  },
+  {
+   "text": "si",
+   "start": 0.96,
+   "end": 1.04
+  },
+  {
+   "text": "tu",
+   "start": 1.12,
+   "end": 1.16
+  },
+  {
+   "text": "as",
+   "start": 1.2,
+   "end": 1.28
+  },
+  {
+   "text": "bien",
+   "start": 1.333,
+   "end": 1.44
+  },
+  {
+   "text": "fait?",
+   "start": 1.52,
+   "end": 2.0
+  },
+  {
+   "text": "Dans",
+   "start": 2.24,
+   "end": 2.4
+  },
+  {
+   "text": "ce",
+   "start": 2.48,
+   "end": 2.56
+  },
+  {
+   "text": "livre,",
+   "start": 2.68,
+   "end": 3.12
+  },
+  {
+   "text": "c'est",
+   "start": 3.173,
+   "end": 3.28
+  },
+  {
+   "text": "un",
+   "start": 3.36,
+   "end": 3.44
+  },
+  {
+   "text": "chien",
+   "start": 3.52,
+   "end": 3.76
+  },
+  {
+   "text": "qui",
+   "start": 3.8,
+   "end": 3.84
+  },
+  {
+   "text": "te",
+   "start": 3.92,
+   "end": 4.0
+  },
+  {
+   "text": "répond.",
+   "start": 4.08,
+   "end": 4.64
+  },
+  {
+   "text": "« Ce",
+   "start": 4.96,
+   "end": 5.04
+  },
+  {
+   "text": "que",
+   "start": 5.08,
+   "end": 5.12
+  },
+  {
+   "text": "tu",
+   "start": 5.2,
+   "end": 5.28
+  },
+  {
+   "text": "as",
+   "start": 5.36,
+   "end": 5.44
+  },
+  {
+   "text": "fait",
+   "start": 5.52,
+   "end": 5.6
+  },
+  {
+   "text": "par",
+   "start": 5.68,
+   "end": 5.76
+  },
+  {
+   "text": "amour",
+   "start": 5.84,
+   "end": 6.24
+  },
+  {
+   "text": "ne",
+   "start": 6.48,
+   "end": 6.56
+  },
+  {
+   "text": "peut",
+   "start": 6.6,
+   "end": 6.8
+  },
+  {
+   "text": "pas",
+   "start": 6.88,
+   "end": 6.96
+  },
+  {
+   "text": "être",
+   "start": 7.04,
+   "end": 7.2
+  },
+  {
+   "text": "une",
+   "start": 7.28,
+   "end": 7.36
+  },
+  {
+   "text": "faute. »",
+   "start": 7.44,
+   "end": 8.347
+  },
+  {
+   "text": "Quatre-vingts",
+   "start": 8.373,
+   "end": 8.8
+  },
+  {
+   "text": "lettres,",
+   "start": 8.92,
+   "end": 9.36
+  },
+  {
+   "text": "à",
+   "start": 9.4,
+   "end": 9.44
+  },
+  {
+   "text": "lire",
+   "start": 9.48,
+   "end": 9.84
+  },
+  {
+   "text": "une",
+   "start": 9.92,
+   "end": 10.0
+  },
+  {
+   "text": "à",
+   "start": 10.04,
+   "end": 10.08
+  },
+  {
+   "text": "la",
+   "start": 10.12,
+   "end": 10.16
+  },
+  {
+   "text": "fois.",
+   "start": 10.32,
+   "end": 10.88
+  },
+  {
+   "text": "Découvre",
+   "start": 10.92,
+   "end": 11.28
+  },
+  {
+   "text": "le",
+   "start": 11.36,
+   "end": 11.44
+  },
+  {
+   "text": "livre",
+   "start": 11.52,
+   "end": 11.76
+  },
+  {
+   "text": "sur",
+   "start": 11.84,
+   "end": 11.92
+  },
+  {
+   "text": "Amazon.",
+   "start": 12.0,
+   "end": 12.8
+  }
+ ],
+ "audio": "books/de-la-haut-chien/audio/J.mp3"
+}

@@ -1,0 +1,267 @@
+{
+ "variant": "E",
+ "durationSec": 19.83,
+ "hookEnd": 2.7,
+ "revealStart": 9.4,
+ "hook": {
+  "lines": [],
+  "background": "books/de-la-haut-chien/assets/scenes/hook-I.jpg",
+  "fit": "cover"
+ },
+ "reading": [
+  {
+   "page": "books/de-la-haut-chien/pages/page-053.png",
+   "rects": [
+    {
+     "x0": 0.1454545512343898,
+     "y0": 0.3938111697926241,
+     "x1": 0.8651143083668719,
+     "y1": 0.41851602192797693
+    },
+    {
+     "x0": 0.1454545512343898,
+     "y0": 0.43087000628702,
+     "x1": 0.8910768296983507,
+     "y1": 0.4555748833550347
+    },
+    {
+     "x0": 0.1454545512343898,
+     "y0": 0.46792881784875406,
+     "x1": 0.22532767478865806,
+     "y1": 0.4926336949167688
+    }
+   ],
+   "passage": "S’il pleut un dimanche et que tu restes sous la couverture, laisse-moi une place. Je serai le poids sur tes pieds.",
+   "start": 2.9,
+   "end": 9.0
+  }
+ ],
+ "reveal": {
+  "cover": "books/de-la-haut-chien/assets/cover-front.jpg",
+  "message": "Un cadeau délicat pour quelqu’un qui a perdu son chien",
+  "cta": "Découvre le livre sur Amazon"
+ },
+ "words": [
+  {
+   "text": "Un",
+   "start": 0.0,
+   "end": 0.16
+  },
+  {
+   "text": "cadeau",
+   "start": 0.28,
+   "end": 0.48
+  },
+  {
+   "text": "pour",
+   "start": 0.56,
+   "end": 0.64
+  },
+  {
+   "text": "quelqu'un",
+   "start": 0.72,
+   "end": 1.04
+  },
+  {
+   "text": "qui",
+   "start": 1.12,
+   "end": 1.2
+  },
+  {
+   "text": "a",
+   "start": 1.28,
+   "end": 1.36
+  },
+  {
+   "text": "perdu",
+   "start": 1.44,
+   "end": 1.68
+  },
+  {
+   "text": "son",
+   "start": 1.76,
+   "end": 1.84
+  },
+  {
+   "text": "chien.",
+   "start": 1.92,
+   "end": 2.48
+  },
+  {
+   "text": "« S'il",
+   "start": 2.853,
+   "end": 3.04
+  },
+  {
+   "text": "pleut",
+   "start": 3.12,
+   "end": 3.28
+  },
+  {
+   "text": "un",
+   "start": 3.32,
+   "end": 3.36
+  },
+  {
+   "text": "dimanche",
+   "start": 3.44,
+   "end": 3.92
+  },
+  {
+   "text": "et",
+   "start": 4.0,
+   "end": 4.08
+  },
+  {
+   "text": "que",
+   "start": 4.12,
+   "end": 4.16
+  },
+  {
+   "text": "tu",
+   "start": 4.24,
+   "end": 4.32
+  },
+  {
+   "text": "restes",
+   "start": 4.44,
+   "end": 4.64
+  },
+  {
+   "text": "sous",
+   "start": 4.68,
+   "end": 4.8
+  },
+  {
+   "text": "la",
+   "start": 4.84,
+   "end": 4.88
+  },
+  {
+   "text": "couverture,",
+   "start": 4.96,
+   "end": 5.84
+  },
+  {
+   "text": "laisse-moi",
+   "start": 5.88,
+   "end": 6.16
+  },
+  {
+   "text": "une",
+   "start": 6.24,
+   "end": 6.32
+  },
+  {
+   "text": "place.",
+   "start": 6.52,
+   "end": 7.04
+  },
+  {
+   "text": "Je",
+   "start": 7.12,
+   "end": 7.2
+  },
+  {
+   "text": "serai",
+   "start": 7.28,
+   "end": 7.44
+  },
+  {
+   "text": "le",
+   "start": 7.52,
+   "end": 7.6
+  },
+  {
+   "text": "poids",
+   "start": 7.68,
+   "end": 7.84
+  },
+  {
+   "text": "sur",
+   "start": 7.92,
+   "end": 8.0
+  },
+  {
+   "text": "tes",
+   "start": 8.08,
+   "end": 8.24
+  },
+  {
+   "text": "pieds. »",
+   "start": 8.293,
+   "end": 9.472
+  },
+  {
+   "text": "« De",
+   "start": 9.568,
+   "end": 9.6
+  },
+  {
+   "text": "là-haut,",
+   "start": 9.68,
+   "end": 10.16
+  },
+  {
+   "text": "je",
+   "start": 10.2,
+   "end": 10.24
+  },
+  {
+   "text": "t'écris »:",
+   "start": 10.32,
+   "end": 11.26
+  },
+  {
+   "text": "un",
+   "start": 11.28,
+   "end": 11.36
+  },
+  {
+   "text": "livre",
+   "start": 11.48,
+   "end": 11.68
+  },
+  {
+   "text": "broché,",
+   "start": 11.76,
+   "end": 12.48
+  },
+  {
+   "text": "papier",
+   "start": 12.533,
+   "end": 12.8
+  },
+  {
+   "text": "crème,",
+   "start": 12.88,
+   "end": 13.44
+  },
+  {
+   "text": "188",
+   "start": 13.52,
+   "end": 14.16
+  },
+  {
+   "text": "pages.",
+   "start": 14.24,
+   "end": 14.88
+  },
+  {
+   "text": "Disponible",
+   "start": 14.96,
+   "end": 15.52
+  },
+  {
+   "text": "sur",
+   "start": 15.6,
+   "end": 15.68
+  },
+  {
+   "text": "Amazon.",
+   "start": 15.92,
+   "end": 16.48
+  }
+ ],
+ "audio": "books/de-la-haut-chien/audio/I.mp3"
+}
