@@ -1,17 +1,20 @@
 import React from 'react';
-import {AbsoluteFill, Img, staticFile, useCurrentFrame, useVideoConfig, interpolate} from 'remotion';
+import {AbsoluteFill, Img, OffthreadVideo, staticFile, useCurrentFrame, useVideoConfig, interpolate} from 'remotion';
 import {PromoProps, SAFE} from '../utils/types';
 import {serif, colors} from '../utils/theme';
 
 export const Hook: React.FC<{hook: PromoProps['hook']; length: number}> = ({hook, length}) => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
-  const zoom = interpolate(frame, [0, length * fps], [1.04, 1.16]);
+  const isVideo = !!hook.background && /\.(mp4|mov|webm)$/i.test(hook.background);
+  const zoom = isVideo ? 1 : interpolate(frame, [0, length * fps], [1.04, 1.16]);
   return (
     <AbsoluteFill style={{background: colors.night}}>
       {hook.background && (
         <AbsoluteFill style={{transform: `scale(${zoom})`}}>
-          <Img src={staticFile(hook.background)} style={{width: '100%', height: '100%', objectFit: 'cover'}} />
+          {/\.(mp4|mov|webm)$/i.test(hook.background)
+            ? <OffthreadVideo src={staticFile(hook.background)} muted style={{width: '100%', height: '100%', objectFit: 'cover'}} />
+            : <Img src={staticFile(hook.background)} style={{width: '100%', height: '100%', objectFit: 'cover'}} />}
         </AbsoluteFill>
       )}
       <AbsoluteFill style={{background: 'linear-gradient(180deg,rgba(0,0,0,.35),rgba(0,0,0,.15) 40%,rgba(0,0,0,.6))'}} />
