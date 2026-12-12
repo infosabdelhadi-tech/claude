@@ -27,14 +27,16 @@ export const Subtitles: React.FC<{words: Word[]; bottom?: number}> = ({words, bo
   return (
     <div style={{position: 'absolute', left: SAFE.side, right: SAFE.side, bottom, textAlign: 'center',
       transform: `scale(${interpolate(pop, [0, 1], [0.92, 1])})`, opacity: pop}}>
+      <div style={{display: 'inline-block', padding: '14px 30px 18px', borderRadius: 36, background: 'rgba(14,10,8,.62)'}}>
       {chunk.map((w, i) => {
         const active = t >= w.start && t < w.end;
         return (
-          <span key={i} style={{fontFamily: serif, fontWeight: 700, fontSize: 84, lineHeight: 1.15, marginRight: 18,
+          <span key={i} style={{fontFamily: serif, fontWeight: 700, fontSize: 76, lineHeight: 1.15, marginRight: 16,
             color: active ? '#ffd93b' : '#fff', textShadow: '0 4px 18px rgba(0,0,0,.85), 0 0 3px rgba(0,0,0,.9)',
             display: 'inline-block'}}>{w.text}</span>
         );
       })}
+      </div>
     </div>
   );
 };

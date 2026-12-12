@@ -11,9 +11,10 @@ export const PageReading: React.FC<{item: PageHighlight; offset: number; length:
   const pageW = W * 0.97, pageH = pageW * 1.5455; // 396x612 pt aspect
   const rect = item.rects[0];
   const cy = ((item.rects[0].y0 + item.rects[item.rects.length - 1].y1) / 2) * pageH;
-  const zoom = interpolate(frame, [0, length * fps], [1.02, 1.3], {easing: Easing.inOut(Easing.cubic)});
+  const zoom = interpolate(frame, [0, length * fps], [1.1, 1.22], {easing: Easing.inOut(Easing.cubic)});
   const ty = Math.min(0, Math.max(H - pageH * zoom, H / 2 - cy * zoom)); // centre highlight, never show the desk
-  const tx = (W - pageW * zoom) / 2;
+  const cx = ((Math.min(...item.rects.map((r) => r.x0)) + Math.max(...item.rects.map((r) => r.x1))) / 2) * pageW * zoom;
+  const tx = Math.min(0, Math.max(W - pageW * zoom, W / 2 - cx)); // centre highlight horizontally, never show the desk
   const drift = Math.sin(frame / 55) * 6;
   return (
     <AbsoluteFill style={{background: 'radial-gradient(circle at 30% 20%,#6b4a2e,#2a1a10 75%)'}}>

@@ -2,6 +2,5 @@ node_modules/
 .env
 out/
 books/*/renders/*.mp4
-books/*/audio/*.mp3
 .cache/
 references/raw/
